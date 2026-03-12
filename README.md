@@ -13,6 +13,8 @@ Currently working at **Autoform India Pvt. Ltd.**, developing full-stack platfor
 I enjoy solving real-world problems and building clean, efficient, and scalable applications.
 
 ---
+## 🌐 Portfolio
+🔗 https://jolly-alpaca-20b051.netlify.app/
 
 ## 🛠 Tech Stack
 **Frontend:** React.js, HTML, CSS, Tailwind  
