@@ -49,7 +49,7 @@ End-to-end warranty & vendor management system
 ---
 
 ## 📫 Connect With Me
-🔗 LinkedIn: https://linkedin.com/in/YOUR-LINK  
+🔗 LinkedIn: www.linkedin.com/in/prabhat-thakur-447632217
 📧 Email: ck.8107@gmail.com  
 
 ---
